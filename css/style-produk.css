@@ -1,0 +1,266 @@
+/* ====== Umum ====== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  color: #111;
+}
+
+/* ====== Header ====== */
+header {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 55px;
+  height: 55px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffcc00;
+}
+
+/* ====== Search Box ====== */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 20px;
+  padding: 4px 10px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  border-radius: 20px;
+  width: 140px;
+}
+
+/* ====== Katalog Produk ====== */
+.produk {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.produk h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.produk p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Tombol Filter */
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: #ffcc00;
+  color: #000;
+}
+
+/* ====== Grid Produk ====== */
+.produk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  align-items: start;
+}
+
+.produk-card {
+  background-color: #fafafa;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+.produk-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.produk-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background: #fff;
+}
+
+.produk-card h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.harga {
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: block;
+  color: #111;
+}
+
+.produk-card button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.produk-card button:hover {
+  background-color: #ffcc00;
+  color: #000;
+}
+
+/* ====== Footer ====== */
+footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ====== Responsif ====== */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    background-color: #000;
+    position: absolute;
+    top: 75px;
+    right: 0;
+    width: 200px;
+    text-align: left;
+    border-radius: 0 0 0 10px;
+    padding: 15px;
+    z-index: 999;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  nav.active {
+    display: flex; /* muncul setelah diklik tombol ☰ */
+  }
+
+  .search-box {
+    display: flex;
+    margin-top: 10px;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 3px 8px;
+  }
+
+  .search-box input {
+    border: none;
+    outline: none;
+    padding: 5px;
+    flex: 1;
+  }
+
+  .search-box button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .produk {
+    padding: 40px 20px;
+  }
+
+  .filter-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .produk-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .produk-card img {
+    height: 200px;
+  }
+}
+.search-box button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+

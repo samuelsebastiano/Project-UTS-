@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk - Hoopology Store</title>
+  <link rel="stylesheet" href="css/style-produk.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="img/logo.webp" alt="Logo Hoopology Store">
+      <h1>Hoopology Store</h1>
+    </div>
+
+    <!-- Tombol menu (mobile) -->
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <nav id="navbar">
+      <a href="index.html">Beranda</a>
+      <a href="produk.html" class="active">Produk</a>
+      <a href="tentang.html">Tentang</a>
+      <a href="kontak.html">Kontak</a>
+      <a href="FAQ.html">FAQ</a>
+
+      <div class="search-box">
+        <input type="text" placeholder="Cari produk..." id="search-input">
+        <button id="search-btn"> </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Katalog Produk -->
+  <section class="produk">
+    <h2>Katalog Produk</h2>
+    <p>Pilih kategori perlengkapan basket sesuai kebutuhanmu!</p>
+
+    <!-- Tombol Filter -->
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="sepatu">Sepatu</button>
+      <button class="filter-btn" data-filter="bola">Bola</button>
+      <button class="filter-btn" data-filter="jersey">Jersey</button>
+      <button class="filter-btn" data-filter="aksesoris">Aksesoris</button>
+    </div>
+
+    <!-- Daftar Produk -->
+    <div class="produk-grid">
+      <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/98e08fe0-2492-4c1a-a50d-17d1c42aedcb/JA+3.png" alt="Nike Ja 3">
+        <h3>Nike Ja 3</h3>
+        <span class="harga">Rp 2.081.137</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/7facfc9d-c7f6-4217-9716-8f3832d5b66a/KOBE+IX+ELITE+LOW+EM+PROTRO.png" alt="Nike Kobe IX Elite Low EM Protro">
+        <h3>Nike Kobe IX Elite Low EM Protro</h3>
+        <span class="harga">Rp 3.163.329</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/ed76e9d0-6df3-4f77-bd47-c7da663c40b3/LEBRON+XXIII.png" alt="Nike Lebron XXIII">
+        <h3>Nike Lebron XXIII</h3>
+        <span class="harga">Rp 3.496.311</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/8addf335-ca86-486f-bfee-81b187a3384a/G.T.+CUT+3.png" alt="Nike GT Cut 3">
+        <h3>Nike GT Cut 3</h3>
+        <span class="harga">Rp 3.329.820</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/91938217-474d-482a-9742-57762bfe4f68/SABRINA+3+ASW.png" alt="Nike Sabrina 3 ASW">
+        <h3>Nike Sabrina 3 ASW</h3>
+        <span class="harga">Rp 1.864.699</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/72e278c9-f72b-4f7c-9ecf-8eb23d672e68/AIR+ZM+G.T.+CUT+ACADEMY+TB.png" alt="Nike GT Cut ACADEMY TB">
+        <h3>Nike GT Cut ACADEMY TB</h3>
+        <span class="harga">Rp 1.581.664</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/2a858e62-29cc-4628-b8ce-002aba2fee66/WMNS+AIR+JORDAN+1+LOW.png" alt="Nike WMNS Air Jordan 1 Low">
+        <h3>Nike WMNS Air Jordan 1 Low</h3>
+        <span class="harga">Rp 2.330.874</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/8de61619-e6dc-4d97-b5de-e9d768264bd4/JORDAN+MVP+92+%28GS%29.png" alt="Nike Air Jordan MVP 92 (GS)">
+        <h3>Nike Air Jordan MVP 92</h3>
+        <span class="harga">Rp 1.563.190</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+        <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/62173348-981c-4892-a37a-022b746b5445/JORDAN+HEIR+SERIES.png" alt="Nike Jordan Heir Series">
+        <h3>Nike Jordan Heir Series</h3>
+        <span class="harga">Rp 1.163.950</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+       <div class="produk-card" data-category="sepatu">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/71504316-0552-45e4-b8ea-ba0d155b353a/KD18+SE.png" alt="Nike KD18 SE">
+        <h3>Nike KD18 SE</h3>
+        <span class="harga">Rp 2.278.495</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="bola">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/e52eaec2-956d-40b2-b1c3-58d7d12bc694/NIKE+ELITE+TOURNAMENT.png" alt="Nike Elite Tournament">
+        <h3>Nike Elite Tournament</h3>
+        <span class="harga">Rp 831.750</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+       <div class="produk-card" data-category="bola">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/888d46d8-7656-4552-9404-5835aa338c3c/JORDAN+CHAMPIONSHIP+8P.png" alt="Nike Jordan Championship 8P">
+        <h3>Nike Jordan Championship</h3>
+        <span class="harga">Rp 1.497.150</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="bola">
+        <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/medium//89/MTA-31232834/molten_molten_full01.jpg" alt="Molten BGMX">
+        <h3>Molten BGMX</h3>
+        <span class="harga">Rp 907.500</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="bola">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/78edc51d-4b21-4d78-8f00-e6149bff859e/NIKE+ALL+COURT+8P+J+MORANT.png" alt="Nike JA All Court 8P J Morant">
+        <h3>Nike JA All Court 8P J Morant</h3>
+        <span class="harga">Rp 748.575</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="bola">
+        <img src="https://assets.fotlinc.com/transform/spalding-medium/b54d254c-2d31-42eb-9f47-1e25bc6adf24/IN_84406E_0_0_0_0_1" alt="Spalding NBA Zi/O Excel">
+        <h3>Spalding NBA Zi/0 Excel</h3>
+        <span class="harga">Rp 415.708</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="bola">
+        <img src="https://assets.fotlinc.com/transform/spalding-medium/670ec62e-bb21-4189-8918-04a8a8f560fd/IN_84407E_0_0_0_0_1" alt="Spalding Marble Grip">
+        <h3>Spalding Marble Gip</h3>
+        <span class="harga">Rp 415.708</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+       <div class="produk-card" data-category="jersey">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/826cb327-e590-41c0-abaf-c044b2ec8137/OKC+MNK+DF+SWGMN+JSY+ICN+22.png" alt="Jersey Nike OKC MNK DF SWGMN JSY ICN 22">
+        <h3>Jersey Nike OKC MNK DF SWGMN JSY ICN 22</h3>
+        <span class="harga">Rp 1.996.200</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+       <div class="produk-card" data-category="jersey">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/22d4a4ae-3afd-4ec0-a00c-50f44b7d415b/MEM+MNK+DF+SWGMN+JSY+HWC+25.png" alt="Jersey Nike MEM MNK DF SWGMN JSY HWC 25">
+        <h3>Jersey Nike MEM MNK DF SWGMN JSY HWC 25</h3>
+        <span class="harga">Rp 1.996.200</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="jersey">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/65031dea-962e-4430-8c09-3a9e0473ceb1/SAS+MNK+DF+SWGMN+JSY+ICN+22.png" alt="Jersey Nike SAS MNK DF SWGMN JSY ICN 22">
+        <h3>Jersey Nike SAS MNK DF SWGMN JSY ICN 22</h3>
+        <span class="harga">Rp 1.996.200</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="jersey">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/03083636-a743-47f1-b4d7-96a86ed40825/GSW+MNK+DFADV+ATH+JSY+ICN+20.png" alt="Jersey Nike GSW MNK DFADV ATH JSY ICN 20">
+        <h3>Jersey Nike GSW MNK DFADV ATH JSY ICN 20</h3>
+        <span class="harga">Rp 1.996.200</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="jersey">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/cd6b3a6c-ff0c-472a-8d51-62abca9f6754/LAL+MNK+DF+SWGMN+JSY+STM+22.png" alt="Jersey Nike LAL MNK DF SWGMN JSY STM 22">
+        <h3>Jersey Nike LAL MNK DF SWGMN JSY STM 22</h3>
+        <span class="harga">Rp 1.996.200</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="jersey">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/0467ef71-a062-4396-9222-2c927f3f0b7a/MIN+MNK+DF+SWGMN+JSY+STM+22.png" alt="Jersey Nike MIN MNK DF SWGMN JSY STM 22">
+        <h3>Jersey Nike MIN MNK DF SWGMN JSY STM 22</h3>
+        <span class="harga">Rp 1.996.200</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="jersey">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/1bd8f39b-4ed9-4634-9e8c-ac576902bdee/NYK+MNK+DF+SWGMN+JSY+ICN+22.png" alt="Jersey Nike NYK MNK DF SWGMN JSY ICN 22">
+        <h3>Jersey Nike NYK MNK DF SWGMN JSY ICN 22</h3>
+        <span class="harga">Rp 1.996.200</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="jersey">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/2a11c52d-9525-4ac4-9b1b-51a888db1b7d/CHA+MNK+DF+SWGMN+JSY+ICN+22.png" alt="Jersey Nike CHA MNK DF SWGMN JSY ICN 22">
+        <h3>Jersey Nike CHA MNK DF SWGMN JSY ICN 22</h3>
+        <span class="harga">Rp 1.996.200</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="aksesoris">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/8aae2eeb-08cf-4ef2-a7df-9fdf96e38524/NIKE+HEADBAND+NBA.png" alt="Nike Headband NBA">
+        <h3>Nike Headband NBA</h3>
+        <span class="harga">Rp 332.700</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="aksesoris">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/a1219515-8482-4be6-8c62-64cdbbbfdcf4/NK+SHOOTER+SLEEVE+2.0+NBA.png" alt="Nike Shooter Sleeve 2.0 NBA">
+        <h3>Nike Shooter Sleeve 2.0 NBA</h3>
+        <span class="harga">Rp 415.875</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+       <div class="produk-card" data-category="aksesoris">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/0c8b3483-33d0-4974-b77d-baba69df0ea4/NIKE+PRO+ELITE+SLEEVES+2.0.png" alt="Nike Pro Elite Sleeves 2.0">
+        <h3>Nike Pro Elite Sleeves 2.0</h3>
+        <span class="harga">Rp 465.780</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="aksesoris">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/3029e234-975e-4e82-b26c-74ae34fe645c/U+NK+ELITE+CUSH+CREW+1PR.png" alt="Nike Elite Cush Crew 1PR">
+        <h3>Nike Elite Cush Crew 1PR</h3>
+        <span class="harga">Rp 299.430</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+      <div class="produk-card" data-category="aksesoris">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/ma9ezc9irahi2cdzdjmj/U+NK+ELITE+CREW+-+NBA+132.png" alt="Nike Elite Crew - NBA 132">
+        <h3>Nike Elite Crew - NBA 132</h3>
+        <span class="harga">Rp 332.700</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+        <div class="produk-card" data-category="aksesoris">
+        <img src="https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/ed631e03-afaf-4ae3-98c9-9eb26237abe0/NK+VARSITY+ELITE+BKPK.png" alt="Nike Varsity Elite BKPK">
+        <h3>Nike Varsity Elite BKPK</h3>
+        <span class="harga">Rp 1.497.150</span>
+        <button>Beli Sekarang</button>
+      </div>
+
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Hoopology Store. Semua Hak Dilindungi.
+  </footer>
+
+  <!-- Script JS -->
+  <script src="script.js"></script>
+</body>
+</html>
